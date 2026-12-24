@@ -1,0 +1,4 @@
+﻿backend: splunk
+output_format: default
+# Sigma CLI backend configuration.
+# Adjust according to your installed pySigma Splunk backend.
