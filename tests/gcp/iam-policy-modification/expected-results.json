@@ -1,0 +1,81 @@
+{
+  "synthetic": true,
+  "use_case": "gcp/iam-policy-modification",
+  "event_id_field": "insertId",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful SetIamPolicy that ADDs roles/owner, roles/editor, serviceAccountTokenCreator or projectIamAdmin.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-iam-s0",
+      "should_match": true,
+      "reason": "privileged role added"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-iam-s1",
+      "should_match": true,
+      "reason": "privileged role added"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-iam-s2",
+      "should_match": true,
+      "reason": "privileged role added"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-iam-s3",
+      "should_match": true,
+      "reason": "privileged role added"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-iam-b0",
+      "should_match": false,
+      "reason": "ADD roles/viewer"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-iam-b1",
+      "should_match": false,
+      "reason": "ADD roles/logging.viewer"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-iam-b2",
+      "should_match": false,
+      "reason": "ADD roles/storage.objectViewer"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-iam-b3",
+      "should_match": false,
+      "reason": "REMOVE roles/owner"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-iam-b4",
+      "should_match": false,
+      "reason": "REMOVE roles/editor"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-iam-e0",
+      "should_match": true,
+      "reason": "owner hidden in multi-delta change"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-iam-e1",
+      "should_match": false,
+      "reason": "denied"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-iam-e2",
+      "should_match": false,
+      "reason": "escalation-capable role not in list: MISSED"
+    }
+  ]
+}

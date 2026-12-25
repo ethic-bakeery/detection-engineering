@@ -1,0 +1,154 @@
+[
+  {
+    "CreationTime": "2026-03-03T09:00:00",
+    "Id": "61f892bf-5880-5ca6-805c-5546f358af4b",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "john.abubakar@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "john.abubakar@bakery.me",
+    "ObjectId": "InboxRule:bad696c6-7ad1-5b42-8ec5-af1f6e940d07",
+    "MailboxGuid": "6df835ae-c825-5578-a533-e72ba855ed01",
+    "MailboxOwnerUPN": "john.abubakar@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "News"
+      },
+      {
+        "Name": "From",
+        "Value": "news@example.org"
+      },
+      {
+        "Name": "MoveToFolder",
+        "Value": "News"
+      }
+    ],
+    "SessionId": "8019a78c-a963-5bc0-b989-441c592572c3"
+  },
+  {
+    "CreationTime": "2026-03-03T09:10:00",
+    "Id": "a8e2de5e-10a8-50b3-87ed-e9abe507749c",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "mary.johnson@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "mary.johnson@bakery.me",
+    "ObjectId": "InboxRule:d2561ba3-4863-507a-94f6-89a66651f621",
+    "MailboxGuid": "bb171696-7527-544c-81d5-96a9c8a0dd49",
+    "MailboxOwnerUPN": "mary.johnson@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "OOO cover"
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "sarah.williams@bakery.me"
+      }
+    ],
+    "SessionId": "3e193e3a-99e7-583a-96a0-3f1a5d0bcc3f"
+  },
+  {
+    "CreationTime": "2026-03-03T09:20:00",
+    "Id": "0d2b4db7-4fed-5a8c-b19b-15c986bedde0",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "david.okafor@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "david.okafor@bakery.me",
+    "ObjectId": "InboxRule:9976a6ae-a8d5-5ef5-aa76-62ad52c5c49c",
+    "MailboxGuid": "62a24870-836b-56c2-9d8b-9a71eb0d5209",
+    "MailboxOwnerUPN": "david.okafor@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "Team"
+      },
+      {
+        "Name": "RedirectTo",
+        "Value": "it.support@bakery.me"
+      }
+    ],
+    "SessionId": "3260356e-0c84-52ea-b9fa-7452dc817cbf"
+  },
+  {
+    "CreationTime": "2026-03-03T09:30:00",
+    "Id": "65db971c-6281-538c-8d07-dd2917e5ef6c",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "sarah.williams@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "sarah.williams@bakery.me",
+    "ObjectId": "InboxRule:944b631e-7c5d-5198-8f04-d8bb4960a475",
+    "MailboxGuid": "fcf19709-e8db-5a27-8652-4e6c9d1601dd",
+    "MailboxOwnerUPN": "sarah.williams@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "Clean"
+      },
+      {
+        "Name": "From",
+        "Value": "promo@example.org"
+      },
+      {
+        "Name": "DeleteMessage",
+        "Value": "True"
+      }
+    ],
+    "SessionId": "69f79d9c-a28a-5d18-a65a-79d2f8388322"
+  },
+  {
+    "CreationTime": "2026-03-03T09:40:00",
+    "Id": "9345587b-f41e-5154-9916-da0c482ce0e0",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "finance.manager@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "finance.manager@bakery.me",
+    "ObjectId": "InboxRule:7f2bc3ce-3b78-584e-af5b-596c6482d664",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "Invoices"
+      },
+      {
+        "Name": "SubjectContainsWords",
+        "Value": "invoice"
+      },
+      {
+        "Name": "MoveToFolder",
+        "Value": "Finance"
+      }
+    ],
+    "SessionId": "6642bbe0-5fee-5830-be57-d75d9a56594e"
+  }
+]

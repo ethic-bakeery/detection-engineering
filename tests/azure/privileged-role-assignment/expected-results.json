@@ -1,0 +1,69 @@
+{
+  "synthetic": true,
+  "use_case": "azure/privileged-role-assignment",
+  "event_id_field": "eventDataId",
+  "evaluate_each_file_separately": true,
+  "logic": "Succeeded roleAssignments/write for Owner, User Access Administrator or Role Based Access Control Administrator.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "16c77136-b919-590d-b7ff-2683224570ea",
+      "should_match": true,
+      "reason": "Owner granted"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "59f8f0c1-1ce8-58c5-a82f-338c75613350",
+      "should_match": true,
+      "reason": "UAA granted"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "08e165f1-f381-5472-811d-b8ab7ffead32",
+      "should_match": true,
+      "reason": "RBACAdmin granted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "a5e52bfd-45b3-5332-ae9b-d2b79ff0aeb9",
+      "should_match": false,
+      "reason": "Reader granted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "b0a01e77-a1f0-5a16-bc0b-738e3f69716e",
+      "should_match": false,
+      "reason": "Reader granted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "a81fcf53-875f-5d5e-9f45-c26359f3e4f8",
+      "should_match": false,
+      "reason": "Contributor granted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "059521ff-2a82-5b4a-a02b-645c016117fc",
+      "should_match": false,
+      "reason": "Reader granted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "5c26b4b8-62d3-59b8-8671-b6dc0cacf873",
+      "should_match": false,
+      "reason": "Contributor granted"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "c096dfda-e599-5a09-9c7a-35ec4735e4c7",
+      "should_match": false,
+      "reason": "failed attempt"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "79df5501-700f-5f28-854b-f67d20dbd5ca",
+      "should_match": true,
+      "reason": "self-assignment from corp IP"
+    }
+  ]
+}

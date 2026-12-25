@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "use_case": "gcp/service-account-key-creation",
+  "event_id_field": "insertId",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful CreateServiceAccountKey by a principal other than the key-rotator service account.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-key-s0",
+      "should_match": true,
+      "reason": "key created by non-rotation principal"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-key-s1",
+      "should_match": true,
+      "reason": "key created by non-rotation principal"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-key-s2",
+      "should_match": true,
+      "reason": "key created by non-rotation principal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-key-b0",
+      "should_match": false,
+      "reason": "approved rotator"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-key-b1",
+      "should_match": false,
+      "reason": "approved rotator"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-key-b2",
+      "should_match": false,
+      "reason": "approved rotator"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-key-b3",
+      "should_match": false,
+      "reason": "key deleted"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-key-b4",
+      "should_match": false,
+      "reason": "key disabled"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-key-e0",
+      "should_match": false,
+      "reason": "denied"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-key-e1",
+      "should_match": true,
+      "reason": "human admin from corp still alerts"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-key-e2",
+      "should_match": false,
+      "reason": "compromised rotator from attacker IP: MISSED"
+    }
+  ]
+}

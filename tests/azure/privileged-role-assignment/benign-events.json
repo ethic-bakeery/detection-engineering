@@ -1,0 +1,292 @@
+[
+  {
+    "authorization": {
+      "action": "Microsoft.Authorization/roleAssignments/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e7c1442c-62ed-524f-9e59-51e83fd86221"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "198.51.100.10",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "48077d0c-ff12-555f-a04e-e1500fc426be",
+    "eventDataId": "a5e52bfd-45b3-5332-ae9b-d2b79ff0aeb9",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-03T09:00:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e7c1442c-62ed-524f-9e59-51e83fd86221/events/a5e52bfd-45b3-5332-ae9b-d2b79ff0aeb9",
+    "level": "Informational",
+    "operationId": "f21394b9-9991-50ce-9fd5-7a2230d4cd21",
+    "operationName": {
+      "value": "Microsoft.Authorization/roleAssignments/write",
+      "localizedValue": "Microsoft.Authorization/roleAssignments/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Authorization",
+      "localizedValue": "Microsoft.Authorization"
+    },
+    "resourceType": {
+      "value": "Microsoft.Authorization/roleAssignments",
+      "localizedValue": "Microsoft.Authorization/roleAssignments"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e7c1442c-62ed-524f-9e59-51e83fd86221",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-03T09:00:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "198.51.100.10",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"Id\":\"e7c1442c-62ed-524f-9e59-51e83fd86221\",\"Properties\":{\"PrincipalId\":\"c87c0f80-c2be-5a02-8033-bc742ef69ade\",\"PrincipalType\":\"User\",\"RoleDefinitionId\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/providers/Microsoft.Authorization/roleDefinitions/acdd72a7-3385-48ef-bd42-f606fba81ae7\",\"Scope\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Authorization/roleAssignments/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/1ff8254a-906a-568c-942e-e59db9ca4de7"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "198.51.100.10",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "c658beae-3a90-5098-84bc-47edc1153cf3",
+    "eventDataId": "b0a01e77-a1f0-5a16-bc0b-738e3f69716e",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-03T09:01:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/1ff8254a-906a-568c-942e-e59db9ca4de7/events/b0a01e77-a1f0-5a16-bc0b-738e3f69716e",
+    "level": "Informational",
+    "operationId": "68331439-37b5-503c-abc8-93ce0a3484ee",
+    "operationName": {
+      "value": "Microsoft.Authorization/roleAssignments/write",
+      "localizedValue": "Microsoft.Authorization/roleAssignments/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Authorization",
+      "localizedValue": "Microsoft.Authorization"
+    },
+    "resourceType": {
+      "value": "Microsoft.Authorization/roleAssignments",
+      "localizedValue": "Microsoft.Authorization/roleAssignments"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/1ff8254a-906a-568c-942e-e59db9ca4de7",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-03T09:01:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "198.51.100.10",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"Id\":\"1ff8254a-906a-568c-942e-e59db9ca4de7\",\"Properties\":{\"PrincipalId\":\"c01ca243-4408-560a-8ff2-a897226e19b3\",\"PrincipalType\":\"User\",\"RoleDefinitionId\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/providers/Microsoft.Authorization/roleDefinitions/acdd72a7-3385-48ef-bd42-f606fba81ae7\",\"Scope\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Authorization/roleAssignments/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/0acf64c8-dff2-5d19-8338-2ebbd732e090"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "198.51.100.10",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "b5f6b411-9466-5ea5-8092-54c9875a4780",
+    "eventDataId": "a81fcf53-875f-5d5e-9f45-c26359f3e4f8",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-03T09:02:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/0acf64c8-dff2-5d19-8338-2ebbd732e090/events/a81fcf53-875f-5d5e-9f45-c26359f3e4f8",
+    "level": "Informational",
+    "operationId": "43f7a456-ca20-5dc5-946e-67cd3aa68305",
+    "operationName": {
+      "value": "Microsoft.Authorization/roleAssignments/write",
+      "localizedValue": "Microsoft.Authorization/roleAssignments/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Authorization",
+      "localizedValue": "Microsoft.Authorization"
+    },
+    "resourceType": {
+      "value": "Microsoft.Authorization/roleAssignments",
+      "localizedValue": "Microsoft.Authorization/roleAssignments"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/0acf64c8-dff2-5d19-8338-2ebbd732e090",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-03T09:02:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "198.51.100.10",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"Id\":\"0acf64c8-dff2-5d19-8338-2ebbd732e090\",\"Properties\":{\"PrincipalId\":\"bfe2b0d7-601e-55da-b400-c2cd60f77636\",\"PrincipalType\":\"User\",\"RoleDefinitionId\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/providers/Microsoft.Authorization/roleDefinitions/b24988ac-6180-42a0-ab88-20f7382dd24c\",\"Scope\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Authorization/roleAssignments/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/887ce69e-ad6a-5ab8-b954-879d4283e9b3"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "198.51.100.10",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "9e50f82e-9521-5a1f-b89a-08265647aef9",
+    "eventDataId": "059521ff-2a82-5b4a-a02b-645c016117fc",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-03T09:03:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/887ce69e-ad6a-5ab8-b954-879d4283e9b3/events/059521ff-2a82-5b4a-a02b-645c016117fc",
+    "level": "Informational",
+    "operationId": "cf127d2a-93d1-5d45-8bd6-88e18f1aece6",
+    "operationName": {
+      "value": "Microsoft.Authorization/roleAssignments/write",
+      "localizedValue": "Microsoft.Authorization/roleAssignments/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Authorization",
+      "localizedValue": "Microsoft.Authorization"
+    },
+    "resourceType": {
+      "value": "Microsoft.Authorization/roleAssignments",
+      "localizedValue": "Microsoft.Authorization/roleAssignments"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/887ce69e-ad6a-5ab8-b954-879d4283e9b3",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-03T09:03:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "198.51.100.10",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"Id\":\"887ce69e-ad6a-5ab8-b954-879d4283e9b3\",\"Properties\":{\"PrincipalId\":\"ee4eee9e-6c9b-5955-8687-c6047d48e2ed\",\"PrincipalType\":\"User\",\"RoleDefinitionId\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/providers/Microsoft.Authorization/roleDefinitions/acdd72a7-3385-48ef-bd42-f606fba81ae7\",\"Scope\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Authorization/roleAssignments/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e0d0e866-f1fa-5867-9a88-5624f32f0477"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "198.51.100.10",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "0b83bc08-18dd-5ec7-9a7e-60a12c3b1582",
+    "eventDataId": "5c26b4b8-62d3-59b8-8671-b6dc0cacf873",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-03T09:04:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e0d0e866-f1fa-5867-9a88-5624f32f0477/events/5c26b4b8-62d3-59b8-8671-b6dc0cacf873",
+    "level": "Informational",
+    "operationId": "07371f5e-3e48-5070-a342-2bf8a9c9c3e6",
+    "operationName": {
+      "value": "Microsoft.Authorization/roleAssignments/write",
+      "localizedValue": "Microsoft.Authorization/roleAssignments/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Authorization",
+      "localizedValue": "Microsoft.Authorization"
+    },
+    "resourceType": {
+      "value": "Microsoft.Authorization/roleAssignments",
+      "localizedValue": "Microsoft.Authorization/roleAssignments"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Authorization/roleAssignments/e0d0e866-f1fa-5867-9a88-5624f32f0477",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-03T09:04:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "198.51.100.10",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"Id\":\"e0d0e866-f1fa-5867-9a88-5624f32f0477\",\"Properties\":{\"PrincipalId\":\"ae29a719-9e7a-59a0-bf0c-614ca4eccd59\",\"PrincipalType\":\"User\",\"RoleDefinitionId\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/providers/Microsoft.Authorization/roleDefinitions/b24988ac-6180-42a0-ab88-20f7382dd24c\",\"Scope\":\"/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod\"}}"
+    }
+  }
+]

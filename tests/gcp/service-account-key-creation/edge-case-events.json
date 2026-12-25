@@ -1,0 +1,96 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "203.0.113.66"
+      },
+      "serviceName": "iam.googleapis.com",
+      "methodName": "google.iam.admin.v1.CreateServiceAccountKey",
+      "resourceName": "projects/-/serviceAccounts/912062192438138355419",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.admin.v1.CreateServiceAccountKeyRequest",
+        "name": "projects/-/serviceAccounts/billing-export@bakery-prod.iam.gserviceaccount.com"
+      },
+      "status": {
+        "code": 7,
+        "message": "PERMISSION_DENIED"
+      }
+    },
+    "insertId": "syn-key-e0",
+    "resource": {
+      "type": "service_account",
+      "labels": {
+        "email_id": "billing-export@bakery-prod.iam.gserviceaccount.com",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:00:00Z",
+    "receiveTimestamp": "2026-03-04T10:00:00Z",
+    "severity": "ERROR",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "iam.googleapis.com",
+      "methodName": "google.iam.admin.v1.CreateServiceAccountKey",
+      "resourceName": "projects/-/serviceAccounts/912062192438138355419",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.admin.v1.CreateServiceAccountKeyRequest",
+        "name": "projects/-/serviceAccounts/billing-export@bakery-prod.iam.gserviceaccount.com"
+      }
+    },
+    "insertId": "syn-key-e1",
+    "resource": {
+      "type": "service_account",
+      "labels": {
+        "email_id": "billing-export@bakery-prod.iam.gserviceaccount.com",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:05:00Z",
+    "receiveTimestamp": "2026-03-04T10:05:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "key-rotator@bakery-prod.iam.gserviceaccount.com"
+      },
+      "requestMetadata": {
+        "callerIp": "203.0.113.66"
+      },
+      "serviceName": "iam.googleapis.com",
+      "methodName": "google.iam.admin.v1.CreateServiceAccountKey",
+      "resourceName": "projects/-/serviceAccounts/912062192438138355419",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.admin.v1.CreateServiceAccountKeyRequest",
+        "name": "projects/-/serviceAccounts/billing-export@bakery-prod.iam.gserviceaccount.com"
+      }
+    },
+    "insertId": "syn-key-e2",
+    "resource": {
+      "type": "service_account",
+      "labels": {
+        "email_id": "billing-export@bakery-prod.iam.gserviceaccount.com",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:10:00Z",
+    "receiveTimestamp": "2026-03-04T10:10:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  }
+]

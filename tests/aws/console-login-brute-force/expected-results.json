@@ -1,0 +1,153 @@
+{
+  "synthetic": true,
+  "use_case": "aws/console-login-brute-force",
+  "event_id_field": "eventID",
+  "evaluate_each_file_separately": true,
+  "logic": "Same account and sourceIPAddress, >=5 failed ConsoleLogin within 10 minutes (inclusive).",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "4a88f5f4-11db-5f79-b05b-f5555e898402",
+      "should_match": true,
+      "reason": "5 failures from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "6c39cf03-538a-5243-8c06-2a5d29edcf9a",
+      "should_match": true,
+      "reason": "5 failures from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "e4d32c5c-6e41-5c89-b6f1-e7895374c512",
+      "should_match": true,
+      "reason": "5 failures from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "897e4e47-e0c1-573e-9110-96f39d08618c",
+      "should_match": true,
+      "reason": "5 failures from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "a796e537-88ef-5fc3-8c7b-272c6b01df07",
+      "should_match": true,
+      "reason": "5 failures from one IP in 4 min"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "d2c7b399-17f7-5a1b-8702-b828d9804519",
+      "should_match": false,
+      "reason": "success"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "e329e695-f6ff-5532-b418-8465bf1c604e",
+      "should_match": false,
+      "reason": "one typo"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "2e4ac117-8929-5e72-b09c-bfb81a77ddbe",
+      "should_match": false,
+      "reason": "success"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "8ab3008b-ba09-5796-90fa-ce2a9851ef1b",
+      "should_match": false,
+      "reason": "one failure"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "42e41642-3540-5168-9e64-e900c687cb8b",
+      "should_match": false,
+      "reason": "one failure hours later"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "ecc5cc89-88ea-5690-822f-555023d23d2b",
+      "should_match": false,
+      "reason": "case A: 4 failures, below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "f38778ac-03d4-5999-9797-eb5b63b104f4",
+      "should_match": false,
+      "reason": "case A: 4 failures, below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "377e6c51-8e54-57c0-a880-97e6b52556bc",
+      "should_match": false,
+      "reason": "case A: 4 failures, below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "b76a72d3-cfbd-58bd-b041-812c4e973478",
+      "should_match": false,
+      "reason": "case A: 4 failures, below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "309b7663-4fca-5d85-acd6-0b77f7ae5405",
+      "should_match": false,
+      "reason": "case B: 5 failures over 16 min"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "8162ce9c-3cec-5a67-bf82-771066e65c80",
+      "should_match": false,
+      "reason": "case B: 5 failures over 16 min"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "00f2d3fb-4a20-5f14-b82a-966fe85bf724",
+      "should_match": false,
+      "reason": "case B: 5 failures over 16 min"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "e9d46107-ddb2-5904-a392-dead169a71f1",
+      "should_match": false,
+      "reason": "case B: 5 failures over 16 min"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "3363c8af-b032-55ed-9247-0ef3f0c7f346",
+      "should_match": false,
+      "reason": "case B: 5 failures over 16 min"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "9e2ee639-26bc-5637-afc2-f91729a37231",
+      "should_match": true,
+      "reason": "case C: exactly 5 in exactly 10 min (inclusive)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "73a8f1b5-b2de-513b-9232-30386fbee095",
+      "should_match": true,
+      "reason": "case C: exactly 5 in exactly 10 min (inclusive)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "944ef947-e4b8-5f67-b655-627b803b4e04",
+      "should_match": true,
+      "reason": "case C: exactly 5 in exactly 10 min (inclusive)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "2252f210-b499-5e16-8d5a-e4f7541be04f",
+      "should_match": true,
+      "reason": "case C: exactly 5 in exactly 10 min (inclusive)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "1695b0d7-5595-58d8-8006-fe1cf63445ec",
+      "should_match": true,
+      "reason": "case C: exactly 5 in exactly 10 min (inclusive)"
+    }
+  ]
+}

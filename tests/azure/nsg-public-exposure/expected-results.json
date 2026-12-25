@@ -1,0 +1,81 @@
+{
+  "synthetic": true,
+  "use_case": "azure/nsg-public-exposure",
+  "event_id_field": "eventDataId",
+  "evaluate_each_file_separately": true,
+  "logic": "Succeeded securityRules/write: inbound Allow, source any/Internet, destination includes 22 or 3389.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "48ca5fd5-4111-5607-84b6-55ecdd9f8496",
+      "should_match": true,
+      "reason": "SSH from any"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "b8ebad87-97f4-5f1b-8879-7a891cf36884",
+      "should_match": true,
+      "reason": "RDP from Internet"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "bc3bcf7f-fc04-57e7-9707-a9dd7b3d55ed",
+      "should_match": true,
+      "reason": "all ports from any"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "f0843a2f-9d2d-572b-9fbb-ba1568efac36",
+      "should_match": false,
+      "reason": "public HTTPS"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "daafda85-a5f8-59ab-afe1-e97477287f70",
+      "should_match": false,
+      "reason": "public HTTP"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "b0f69449-1e03-5b42-82aa-cbeedf6dcf59",
+      "should_match": false,
+      "reason": "SSH from corp"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "1b0b9432-7d22-544d-96de-2eaff025b276",
+      "should_match": false,
+      "reason": "RDP internal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "dd21c39b-b27f-545a-912a-849825bd2bda",
+      "should_match": false,
+      "reason": "deny"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "6ac9d62b-8ca7-5633-ab05-01620d67a664",
+      "should_match": false,
+      "reason": "outbound"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "5b57591f-783f-54e2-b789-a10a2a9a4f2a",
+      "should_match": true,
+      "reason": "range containing 22"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "f4846bff-5d1f-51fc-a5c7-fdbad33a2b30",
+      "should_match": true,
+      "reason": "array form source"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "2523bed1-b186-5ae6-83d3-d8946a9d4c7f",
+      "should_match": false,
+      "reason": "half the internet: MISSED"
+    }
+  ]
+}

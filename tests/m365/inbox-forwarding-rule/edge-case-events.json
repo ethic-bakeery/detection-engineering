@@ -1,0 +1,86 @@
+[
+  {
+    "CreationTime": "2026-03-04T10:00:00",
+    "Id": "6c52b795-1f22-5722-ba95-5efa6f723299",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "finance.manager@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "finance.manager@bakery.me",
+    "ObjectId": "InboxRule:1ca0ea1d-5a7c-5fd2-934a-ef48272e257e",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "mix"
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "sarah.williams@bakery.me;collector@example.com"
+      }
+    ],
+    "SessionId": "5eb6ab32-a30b-5615-acd1-bf643c351373"
+  },
+  {
+    "CreationTime": "2026-03-04T10:05:00",
+    "Id": "4b6d7e4a-ff04-57dc-ac8a-8552c18f2061",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "finance.manager@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "finance.manager@bakery.me",
+    "ObjectId": "InboxRule:ffb492e3-edd5-5bfd-80f2-a12635575ff0",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "look"
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "sarah@bakery.me.example.com"
+      }
+    ],
+    "SessionId": "768f73c5-0186-584a-9266-3b534b03be97"
+  },
+  {
+    "CreationTime": "2026-03-04T10:10:00",
+    "Id": "2239ade5-7a65-596d-baf5-7058895d1d32",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "False",
+    "UserKey": "finance.manager@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "198.51.100.10",
+    "UserId": "finance.manager@bakery.me",
+    "ObjectId": "InboxRule:024422c9-dc9e-5bcd-a1ec-8a19045c67bf",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "fail"
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "collector@example.com"
+      }
+    ],
+    "SessionId": "1715bc57-f7ed-5cab-82a0-cb7c04a263f6"
+  }
+]

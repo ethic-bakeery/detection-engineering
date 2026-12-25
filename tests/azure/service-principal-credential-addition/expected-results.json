@@ -1,0 +1,69 @@
+{
+  "synthetic": true,
+  "use_case": "azure/service-principal-credential-addition",
+  "event_id_field": "id",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful 'Add service principal credentials' not initiated by app bakery-secrets-rotation.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "8f2ceb5a-ea4e-5e99-8387-ceb2dcd8f2f5",
+      "should_match": true,
+      "reason": "credential added outside rotation automation"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "62f311b6-9034-54b2-b3ae-fa5d96f73675",
+      "should_match": true,
+      "reason": "credential added outside rotation automation"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "ca3b809d-3b55-53de-bad6-bc2ddde95063",
+      "should_match": true,
+      "reason": "credential added outside rotation automation"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "8d964fbc-5236-57d7-a44f-a74641b4eeee",
+      "should_match": false,
+      "reason": "approved rotation"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "60a16d89-40d3-5f2b-a7a0-2572e9d63b8d",
+      "should_match": false,
+      "reason": "approved rotation"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "3d1a73ad-53dd-5dc5-bf61-dd0b306d4a09",
+      "should_match": false,
+      "reason": "SP created"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "3171fa96-cc4b-5e49-896f-e758448da055",
+      "should_match": false,
+      "reason": "other update"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "ba2961e7-6839-5c1e-9e63-53114693af55",
+      "should_match": false,
+      "reason": "credential removed"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "d51fb27e-1aff-5dd1-a866-04a3694a7b1a",
+      "should_match": false,
+      "reason": "failed"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "ab0c9b3a-6406-519a-9109-53096e88b675",
+      "should_match": true,
+      "reason": "admin from corp still alerts; triage with change ticket"
+    }
+  ]
+}

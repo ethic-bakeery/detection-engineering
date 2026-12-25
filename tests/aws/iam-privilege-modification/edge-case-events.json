@@ -1,0 +1,61 @@
+[
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-04T10:00:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "AttachUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "errorCode": "AccessDenied",
+    "errorMessage": "Synthetic access denied",
+    "requestParameters": {
+      "userName": "john.abubakar",
+      "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+    },
+    "responseElements": null,
+    "requestID": "c5d5a550-5089-5431-ad2b-6ab31d113b6d",
+    "eventID": "df93439e-0e9c-5ceb-92f8-01d39a99b818",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-04T10:05:00Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "PutUserPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "userName": "john.abubakar",
+      "policyName": "iam",
+      "policyDocument": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Effect\":\"Allow\",\"Action\":\"iam:*\",\"Resource\":\"*\"}]}"
+    },
+    "responseElements": null,
+    "requestID": "c17a1ce8-09c0-57c2-ae9b-a2490bda5971",
+    "eventID": "fb216731-9ee9-5231-acbd-72c6787c989a",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  }
+]

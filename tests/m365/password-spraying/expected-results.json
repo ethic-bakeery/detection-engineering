@@ -1,0 +1,159 @@
+{
+  "synthetic": true,
+  "use_case": "m365/password-spraying",
+  "event_id_field": "id",
+  "evaluate_each_file_separately": true,
+  "logic": "Same ipAddress, status.errorCode 50126, >=5 distinct userPrincipalName within 10 minutes. Threshold is illustrative; tune to your baseline.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "0aa0dd58-a0fa-51aa-8e46-9c3daef85068",
+      "should_match": true,
+      "reason": "one of 5 distinct users failing from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "a7107ed6-f066-5761-8ca0-d2a16dc10010",
+      "should_match": true,
+      "reason": "one of 5 distinct users failing from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "1e71c8ca-36e7-5fa5-80a9-f356cae45e81",
+      "should_match": true,
+      "reason": "one of 5 distinct users failing from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "90e62625-b0a3-5e9b-b593-404c087c042b",
+      "should_match": true,
+      "reason": "one of 5 distinct users failing from one IP in 4 min"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "2390eff4-1d1e-508b-b9e2-8a292b93688a",
+      "should_match": true,
+      "reason": "one of 5 distinct users failing from one IP in 4 min"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "00617c4b-996c-5160-87bd-af6f1cdbb6ec",
+      "should_match": false,
+      "reason": "success"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "20a7c43d-0f41-5a18-b251-60629e0ec510",
+      "should_match": false,
+      "reason": "single typo"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "37468378-9530-57b2-9314-8b3d5632e225",
+      "should_match": false,
+      "reason": "success after typo"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "3e254505-552c-5e3f-b305-0dbde6ef2289",
+      "should_match": false,
+      "reason": "success"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "e746352b-6a78-513d-b0d0-7639ddd895d2",
+      "should_match": false,
+      "reason": "isolated failure"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "e968b0d3-0492-5fb8-a694-c644c5d9ed6b",
+      "should_match": false,
+      "reason": "isolated failure"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "5ef38dd3-d0a2-5463-9ab4-a6b41050f908",
+      "should_match": false,
+      "reason": "case A: 4 users, one below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "d5f87508-ca5b-573d-9b19-fd8612d5c917",
+      "should_match": false,
+      "reason": "case A: 4 users, one below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "d6b0fad1-ab85-5d7b-8305-7af9a74340bc",
+      "should_match": false,
+      "reason": "case A: 4 users, one below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "37042a44-0133-5a7a-9a94-47bcd01b81cd",
+      "should_match": false,
+      "reason": "case A: 4 users, one below threshold"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "8341242b-3dc6-5f36-aba8-e7124b4693c4",
+      "should_match": false,
+      "reason": "case B: 5 users spread over 40 min (low-and-slow is MISSED)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "79267c0c-b4c2-5471-8abb-6511898a56f9",
+      "should_match": false,
+      "reason": "case B: 5 users spread over 40 min (low-and-slow is MISSED)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "5d40426b-19d5-5241-b887-e6b3454a1584",
+      "should_match": false,
+      "reason": "case B: 5 users spread over 40 min (low-and-slow is MISSED)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "b89465b2-5438-5b41-9da8-1f1202acc4b1",
+      "should_match": false,
+      "reason": "case B: 5 users spread over 40 min (low-and-slow is MISSED)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "efbf8f0c-51ce-5dcf-baec-66e37036d974",
+      "should_match": false,
+      "reason": "case B: 5 users spread over 40 min (low-and-slow is MISSED)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "f270705b-8559-53bf-a2e6-553653bce65f",
+      "should_match": false,
+      "reason": "case C: 5 failures, ONE user (brute force, not spray)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "9bb38126-4db4-5daa-a256-f018420de8d0",
+      "should_match": false,
+      "reason": "case C: 5 failures, ONE user (brute force, not spray)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "4d8acf47-8b7e-5368-827b-6742e54c7385",
+      "should_match": false,
+      "reason": "case C: 5 failures, ONE user (brute force, not spray)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "d25ee178-6de1-53a3-86f9-a3fdff37d5e4",
+      "should_match": false,
+      "reason": "case C: 5 failures, ONE user (brute force, not spray)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "ddd882f6-d229-5727-82c1-c5fd26e740f2",
+      "should_match": false,
+      "reason": "case C: 5 failures, ONE user (brute force, not spray)"
+    }
+  ]
+}

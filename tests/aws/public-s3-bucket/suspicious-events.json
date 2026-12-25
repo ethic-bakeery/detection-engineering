@@ -1,0 +1,118 @@
+[
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-02T02:10:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "bucketName": "bakery-me-finance",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-finance/*"
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "b54dbdab-73a8-5d4b-ada2-8a463198bbeb",
+    "eventID": "d130fe5e-97aa-5708-8585-f9f1483ebfe5",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-02T02:11:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "bucketName": "bakery-me-hr",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "AWS": "*"
+            },
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-hr/*"
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "c9d722ab-74be-5069-bd39-f13aa3c16f1d",
+    "eventID": "2d0f2bb3-412a-55c8-99f4-11ed7b6b7863",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-02T02:12:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "bucketName": "bakery-me-backups",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-backups/*"
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "3cffc3d2-2a65-58fc-8099-033f80cfe783",
+    "eventID": "0ea54b71-227b-5e89-bf7a-06c3ca979f15",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  }
+]

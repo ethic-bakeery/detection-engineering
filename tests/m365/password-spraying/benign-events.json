@@ -1,0 +1,110 @@
+[
+  {
+    "id": "00617c4b-996c-5160-87bd-af6f1cdbb6ec",
+    "createdDateTime": "2026-03-03T08:00:00Z",
+    "userDisplayName": "John Abubakar",
+    "userPrincipalName": "john.abubakar@bakery.me",
+    "userId": "e39f3e18-d671-593d-9e23-af26122d5700",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "99c2959e-631d-5fc8-bb1b-192294cb2404",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 0,
+      "failureReason": null,
+      "additionalDetails": null
+    }
+  },
+  {
+    "id": "20a7c43d-0f41-5a18-b251-60629e0ec510",
+    "createdDateTime": "2026-03-03T08:01:00Z",
+    "userDisplayName": "Mary Johnson",
+    "userPrincipalName": "mary.johnson@bakery.me",
+    "userId": "c87c0f80-c2be-5a02-8033-bc742ef69ade",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "42bb4857-86e7-5dc9-820f-c6abcb03b37c",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    }
+  },
+  {
+    "id": "37468378-9530-57b2-9314-8b3d5632e225",
+    "createdDateTime": "2026-03-03T08:01:20Z",
+    "userDisplayName": "Mary Johnson",
+    "userPrincipalName": "mary.johnson@bakery.me",
+    "userId": "c87c0f80-c2be-5a02-8033-bc742ef69ade",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "e2368c8c-d0e0-567a-a111-f039f7771f8c",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 0,
+      "failureReason": null,
+      "additionalDetails": null
+    }
+  },
+  {
+    "id": "3e254505-552c-5e3f-b305-0dbde6ef2289",
+    "createdDateTime": "2026-03-03T08:05:00Z",
+    "userDisplayName": "David Okafor",
+    "userPrincipalName": "david.okafor@bakery.me",
+    "userId": "bfe2b0d7-601e-55da-b400-c2cd60f77636",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.25",
+    "clientAppUsed": "Browser",
+    "correlationId": "8ae23d21-15bb-504e-ae3f-d00133281cf9",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 0,
+      "failureReason": null,
+      "additionalDetails": null
+    }
+  },
+  {
+    "id": "e746352b-6a78-513d-b0d0-7639ddd895d2",
+    "createdDateTime": "2026-03-03T08:30:00Z",
+    "userDisplayName": "Sarah Williams",
+    "userPrincipalName": "sarah.williams@bakery.me",
+    "userId": "c01ca243-4408-560a-8ff2-a897226e19b3",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "7975104f-2d0d-59a1-b7f5-9c4f1b316c2e",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    }
+  },
+  {
+    "id": "e968b0d3-0492-5fb8-a694-c644c5d9ed6b",
+    "createdDateTime": "2026-03-03T11:00:00Z",
+    "userDisplayName": "It Support",
+    "userPrincipalName": "it.support@bakery.me",
+    "userId": "ae29a719-9e7a-59a0-bf0c-614ca4eccd59",
+    "appId": "d108b685-6f30-5bef-9d87-a27d0b3eb51c",
+    "appDisplayName": "Azure Portal",
+    "ipAddress": "198.51.100.25",
+    "clientAppUsed": "Browser",
+    "correlationId": "4a72d15d-9b44-5f37-8d36-6bf40b931444",
+    "isInteractive": true,
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    }
+  }
+]

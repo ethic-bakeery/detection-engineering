@@ -1,0 +1,118 @@
+[
+  {
+    "CreationTime": "2026-03-02T03:00:00",
+    "Id": "7602b046-b559-5c7d-9c91-7feebbddec51",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "finance.manager@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "finance.manager@bakery.me",
+    "ObjectId": "InboxRule:b33760e3-ff4f-531a-b0d4-f325792c9dad",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "."
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "collector@example.com"
+      },
+      {
+        "Name": "DeleteMessage",
+        "Value": "True"
+      }
+    ],
+    "SessionId": "f7dd67f8-219c-5e2b-a79d-cae7806e7b94"
+  },
+  {
+    "CreationTime": "2026-03-02T03:02:00",
+    "Id": "17a478d1-e5ce-5d48-90cd-0578fd7bf15f",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "mary.johnson@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "mary.johnson@bakery.me",
+    "ObjectId": "InboxRule:8934f770-d13e-55b3-a9f1-3efd6c4f8c45",
+    "MailboxGuid": "bb171696-7527-544c-81d5-96a9c8a0dd49",
+    "MailboxOwnerUPN": "mary.johnson@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "sync"
+      },
+      {
+        "Name": "RedirectTo",
+        "Value": "collector@example.com"
+      }
+    ],
+    "SessionId": "fc25bbd9-bf9e-5c96-aa45-ee88175741d8"
+  },
+  {
+    "CreationTime": "2026-03-02T03:04:00",
+    "Id": "988417df-16b4-5c68-99de-f652ea48ed86",
+    "Operation": "New-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "john.abubakar@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "john.abubakar@bakery.me",
+    "ObjectId": "InboxRule:b56ea673-f183-536a-9d8f-a9911b1a4d6d",
+    "MailboxGuid": "6df835ae-c825-5578-a533-e72ba855ed01",
+    "MailboxOwnerUPN": "john.abubakar@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "arch"
+      },
+      {
+        "Name": "ForwardAsAttachmentTo",
+        "Value": "drop@example.net"
+      }
+    ],
+    "SessionId": "0878d460-ddd4-5920-82a7-43225f30d6ae"
+  },
+  {
+    "CreationTime": "2026-03-02T03:06:00",
+    "Id": "87897288-3a4e-5824-b0a4-0d1861cac222",
+    "Operation": "Set-InboxRule",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 1,
+    "ResultStatus": "True",
+    "UserKey": "david.okafor@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "david.okafor@bakery.me",
+    "ObjectId": "InboxRule:aedc1a41-abbf-5c87-b8ae-1d26309da4d4",
+    "MailboxGuid": "62a24870-836b-56c2-9d8b-9a71eb0d5209",
+    "MailboxOwnerUPN": "david.okafor@bakery.me",
+    "Parameters": [
+      {
+        "Name": "Name",
+        "Value": "x"
+      },
+      {
+        "Name": "ForwardTo",
+        "Value": "collector@example.com"
+      }
+    ],
+    "SessionId": "2d6df0c7-ed0a-56f9-b12f-8d50623cf58e"
+  }
+]

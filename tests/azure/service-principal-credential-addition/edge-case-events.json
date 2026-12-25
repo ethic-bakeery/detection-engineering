@@ -1,0 +1,64 @@
+[
+  {
+    "id": "d51fb27e-1aff-5dd1-a866-04a3694a7b1a",
+    "category": "ApplicationManagement",
+    "correlationId": "b649d36f-cdd0-5bcf-beac-78e20682bbbc",
+    "result": "failure",
+    "resultReason": "",
+    "activityDisplayName": "Add service principal credentials",
+    "activityDateTime": "2026-03-04T10:00:00Z",
+    "loggedByService": "Core Directory",
+    "operationType": "Update",
+    "initiatedBy": {
+      "user": {
+        "id": "ae29a719-9e7a-59a0-bf0c-614ca4eccd59",
+        "displayName": "it.support",
+        "userPrincipalName": "it.support@bakery.me",
+        "ipAddress": "203.0.113.66"
+      },
+      "app": null
+    },
+    "targetResources": [
+      {
+        "id": "3a380178-566f-5ac9-869e-afd697dd98c2",
+        "displayName": "bakery-payroll-api",
+        "type": "ServicePrincipal",
+        "userPrincipalName": null,
+        "groupType": null,
+        "modifiedProperties": []
+      }
+    ],
+    "additionalDetails": []
+  },
+  {
+    "id": "ab0c9b3a-6406-519a-9109-53096e88b675",
+    "category": "ApplicationManagement",
+    "correlationId": "9cd34073-fa15-5b11-bd42-4484629b54ae",
+    "result": "success",
+    "resultReason": "",
+    "activityDisplayName": "Add service principal credentials",
+    "activityDateTime": "2026-03-04T10:05:00Z",
+    "loggedByService": "Core Directory",
+    "operationType": "Update",
+    "initiatedBy": {
+      "user": {
+        "id": "84dbbe30-fafa-59b1-a9a2-c1fc55ffabf6",
+        "displayName": "admin.ops",
+        "userPrincipalName": "admin.ops@bakery.me",
+        "ipAddress": "198.51.100.10"
+      },
+      "app": null
+    },
+    "targetResources": [
+      {
+        "id": "3a380178-566f-5ac9-869e-afd697dd98c2",
+        "displayName": "bakery-payroll-api",
+        "type": "ServicePrincipal",
+        "userPrincipalName": null,
+        "groupType": null,
+        "modifiedProperties": []
+      }
+    ],
+    "additionalDetails": []
+  }
+]

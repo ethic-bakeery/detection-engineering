@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "use_case": "aws/iam-privilege-modification",
+  "event_id_field": "eventID",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful attach of AdministratorAccess/IAMFullAccess, or inline policy allowing Action * on Resource *, excluding the TerraformDeploy role.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "1f24677c-aea5-50f8-be11-a0599ffd2069",
+      "should_match": true,
+      "reason": "admin attached to user"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "e04c6d8a-c8e3-5775-b739-326f85821ac3",
+      "should_match": true,
+      "reason": "IAM full access to role"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "285c6b0e-2c3a-566c-90d3-cdf76e764d9b",
+      "should_match": true,
+      "reason": "admin to group"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "ff523aae-617c-588c-bb0b-fe09d673ccf8",
+      "should_match": true,
+      "reason": "inline *:*"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "6adcaf12-6896-5a6c-8545-cbd1e6fb7eef",
+      "should_match": false,
+      "reason": "read only"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "de32fa89-25e4-5acd-9248-46f284e977a7",
+      "should_match": false,
+      "reason": "read only"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "7530b970-e5b8-55f7-9503-272e84f785bf",
+      "should_match": false,
+      "reason": "scoped inline"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "78cad45b-b24a-503c-a660-2394b8c26a44",
+      "should_match": false,
+      "reason": "privilege removed"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "e883cb35-4a9c-5d4c-a5c7-ce7b2a86a14b",
+      "should_match": false,
+      "reason": "allowlisted pipeline"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "df93439e-0e9c-5ceb-92f8-01d39a99b818",
+      "should_match": false,
+      "reason": "denied attempt; hunt separately"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "fb216731-9ee9-5231-acbd-72c6787c989a",
+      "should_match": false,
+      "reason": "iam:* escalates to admin but this logic MISSES it"
+    }
+  ]
+}

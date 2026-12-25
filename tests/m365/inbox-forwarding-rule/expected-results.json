@@ -1,0 +1,81 @@
+{
+  "synthetic": true,
+  "use_case": "m365/inbox-forwarding-rule",
+  "event_id_field": "Id",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful New-/Set-InboxRule with ForwardTo, ForwardAsAttachmentTo or RedirectTo containing a non-bakery.me recipient.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "7602b046-b559-5c7d-9c91-7feebbddec51",
+      "should_match": true,
+      "reason": "external forward"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "17a478d1-e5ce-5d48-90cd-0578fd7bf15f",
+      "should_match": true,
+      "reason": "external redirect"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "988417df-16b4-5c68-99de-f652ea48ed86",
+      "should_match": true,
+      "reason": "external forward as attachment"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "87897288-3a4e-5824-b0a4-0d1861cac222",
+      "should_match": true,
+      "reason": "existing rule modified"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "61f892bf-5880-5ca6-805c-5546f358af4b",
+      "should_match": false,
+      "reason": "folder sort"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "a8e2de5e-10a8-50b3-87ed-e9abe507749c",
+      "should_match": false,
+      "reason": "internal forward"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "0d2b4db7-4fed-5a8c-b19b-15c986bedde0",
+      "should_match": false,
+      "reason": "internal redirect"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "65db971c-6281-538c-8d07-dd2917e5ef6c",
+      "should_match": false,
+      "reason": "delete promos"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "9345587b-f41e-5154-9916-da0c482ce0e0",
+      "should_match": false,
+      "reason": "folder sort"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "6c52b795-1f22-5722-ba95-5efa6f723299",
+      "should_match": true,
+      "reason": "mixed internal and external recipients"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "4b6d7e4a-ff04-57dc-ac8a-8552c18f2061",
+      "should_match": true,
+      "reason": "lookalike domain"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "2239ade5-7a65-596d-baf5-7058895d1d32",
+      "should_match": false,
+      "reason": "cmdlet failed; still worth hunting"
+    }
+  ]
+}

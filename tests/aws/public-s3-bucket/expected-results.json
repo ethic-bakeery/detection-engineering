@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "use_case": "aws/public-s3-bucket",
+  "event_id_field": "eventID",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful PutBucketPolicy with an Allow statement for Principal * with no Condition.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "d130fe5e-97aa-5708-8585-f9f1483ebfe5",
+      "should_match": true,
+      "reason": "anonymous principal allowed"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "2d0f2bb3-412a-55c8-99f4-11ed7b6b7863",
+      "should_match": true,
+      "reason": "anonymous principal allowed"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "0ea54b71-227b-5e89-bf7a-06c3ca979f15",
+      "should_match": true,
+      "reason": "anonymous principal allowed"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "e3dc7925-2817-5ccd-899b-986e7c8e6448",
+      "should_match": false,
+      "reason": "named principal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "f4886f70-5567-5372-b4d6-8a80b6c51277",
+      "should_match": false,
+      "reason": "named principal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "98c4170f-9d2c-5308-b482-843489a0cef1",
+      "should_match": false,
+      "reason": "named principal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "fec92b70-136d-554a-838e-0bd4cfc42e5e",
+      "should_match": false,
+      "reason": "service principal"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "cdeb3864-dfd7-5d60-9771-e3942d46f1a2",
+      "should_match": false,
+      "reason": "Deny *"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "2935ba70-6864-58c1-ae21-6e6e1e45864e",
+      "should_match": false,
+      "reason": "conditioned wildcard"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "e8c0bebe-1dfb-53ab-bce7-609f659cb8ba",
+      "should_match": false,
+      "reason": "meaningless condition: PUBLIC but MISSED"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "eb26c5ad-503d-582a-96dd-15f2769ba1b2",
+      "should_match": false,
+      "reason": "denied attempt"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "cloudresourcemanager.googleapis.com",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/bakery-prod",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.v1.SetIamPolicyRequest",
+        "resource": "bakery-prod"
+      },
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/viewer",
+              "member": "user:mary.johnson@bakery.me"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-iam-b0",
+    "resource": {
+      "type": "project",
+      "labels": {
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-03T09:30:00Z",
+    "receiveTimestamp": "2026-03-03T09:30:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "cloudresourcemanager.googleapis.com",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/bakery-prod",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.v1.SetIamPolicyRequest",
+        "resource": "bakery-prod"
+      },
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/logging.viewer",
+              "member": "user:mary.johnson@bakery.me"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-iam-b1",
+    "resource": {
+      "type": "project",
+      "labels": {
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-03T09:31:00Z",
+    "receiveTimestamp": "2026-03-03T09:31:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "cloudresourcemanager.googleapis.com",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/bakery-prod",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.v1.SetIamPolicyRequest",
+        "resource": "bakery-prod"
+      },
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "user:mary.johnson@bakery.me"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-iam-b2",
+    "resource": {
+      "type": "project",
+      "labels": {
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-03T09:32:00Z",
+    "receiveTimestamp": "2026-03-03T09:32:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "cloudresourcemanager.googleapis.com",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/bakery-prod",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.v1.SetIamPolicyRequest",
+        "resource": "bakery-prod"
+      },
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "REMOVE",
+              "role": "roles/owner",
+              "member": "user:mary.johnson@bakery.me"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-iam-b3",
+    "resource": {
+      "type": "project",
+      "labels": {
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-03T09:33:00Z",
+    "receiveTimestamp": "2026-03-03T09:33:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "198.51.100.10"
+      },
+      "serviceName": "cloudresourcemanager.googleapis.com",
+      "methodName": "SetIamPolicy",
+      "resourceName": "projects/bakery-prod",
+      "request": {
+        "@type": "type.googleapis.com/google.iam.v1.SetIamPolicyRequest",
+        "resource": "bakery-prod"
+      },
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "REMOVE",
+              "role": "roles/editor",
+              "member": "user:mary.johnson@bakery.me"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-iam-b4",
+    "resource": {
+      "type": "project",
+      "labels": {
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-03T09:34:00Z",
+    "receiveTimestamp": "2026-03-03T09:34:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  }
+]

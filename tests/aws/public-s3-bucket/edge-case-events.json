@@ -1,0 +1,128 @@
+[
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-04T10:00:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "bucketName": "bakery-me-assets",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-assets/*",
+            "Condition": {
+              "IpAddress": {
+                "aws:SourceIp": "198.51.100.0/24"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "7e5cb070-5f4b-5131-844d-7161ec8c2b0a",
+    "eventID": "2935ba70-6864-58c1-ae21-6e6e1e45864e",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-04T10:05:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "requestParameters": {
+      "bucketName": "bakery-me-assets",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-assets/*",
+            "Condition": {
+              "IpAddress": {
+                "aws:SourceIp": "0.0.0.0/0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "2a6547c7-020b-5bdf-9a27-d1380f8a33d2",
+    "eventID": "e8c0bebe-1dfb-53ab-bce7-609f659cb8ba",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.08",
+    "userIdentity": {
+      "type": "IAMUser",
+      "principalId": "AIDASYNTHETICUSER",
+      "arn": "arn:aws:iam::123456789012:user/cloud.admin",
+      "accountId": "123456789012",
+      "userName": "cloud.admin"
+    },
+    "eventTime": "2026-03-04T10:10:00Z",
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "PutBucketPolicy",
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "203.0.113.66",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "errorCode": "AccessDenied",
+    "errorMessage": "Synthetic access denied",
+    "requestParameters": {
+      "bucketName": "bakery-me-finance",
+      "bucketPolicy": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::bakery-me-finance/*"
+          }
+        ]
+      }
+    },
+    "responseElements": null,
+    "requestID": "53838d9f-51f1-57f4-aaec-31d380eab8c2",
+    "eventID": "eb26c5ad-503d-582a-96dd-15f2769ba1b2",
+    "readOnly": false,
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "123456789012",
+    "eventCategory": "Management"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "authorization": {
+      "action": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s0"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "203.0.113.66",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "ca0ea4ce-ab66-5a8b-9061-b09d29819485",
+    "eventDataId": "48ca5fd5-4111-5607-84b6-55ecdd9f8496",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-02T02:10:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s0/events/48ca5fd5-4111-5607-84b6-55ecdd9f8496",
+    "level": "Informational",
+    "operationId": "f788be61-bcb4-5b5b-9428-043ea63f352d",
+    "operationName": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Network",
+      "localizedValue": "Microsoft.Network"
+    },
+    "resourceType": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s0",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-02T02:10:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "203.0.113.66",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"properties\":{\"protocol\":\"Tcp\",\"sourcePortRange\":\"*\",\"destinationAddressPrefix\":\"*\",\"destinationPortRange\":\"22\",\"access\":\"Allow\",\"direction\":\"Inbound\",\"priority\":100,\"sourceAddressPrefix\":\"*\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s1"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "203.0.113.66",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "ac3f44ab-4d3d-5904-85be-a7cd9c8ce81e",
+    "eventDataId": "b8ebad87-97f4-5f1b-8879-7a891cf36884",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-02T02:11:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s1/events/b8ebad87-97f4-5f1b-8879-7a891cf36884",
+    "level": "Informational",
+    "operationId": "683701bb-4844-57fa-89cf-0b808ef78056",
+    "operationName": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Network",
+      "localizedValue": "Microsoft.Network"
+    },
+    "resourceType": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s1",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-02T02:11:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "203.0.113.66",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"properties\":{\"protocol\":\"Tcp\",\"sourcePortRange\":\"*\",\"destinationAddressPrefix\":\"*\",\"destinationPortRange\":\"3389\",\"access\":\"Allow\",\"direction\":\"Inbound\",\"priority\":101,\"sourceAddressPrefix\":\"Internet\"}}"
+    }
+  },
+  {
+    "authorization": {
+      "action": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "scope": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s2"
+    },
+    "caller": "cloud.admin@bakery.me",
+    "channels": "Operation",
+    "claims": {
+      "ipaddr": "203.0.113.66",
+      "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn": "cloud.admin@bakery.me",
+      "http://schemas.microsoft.com/identity/claims/tenantid": "54ba30c8-99b6-584a-892d-1b17f28958b3"
+    },
+    "correlationId": "5c17c19b-9fce-5fd1-aae0-2bd5fd3c4d80",
+    "eventDataId": "bc3bcf7f-fc04-57e7-9707-a9dd7b3d55ed",
+    "eventName": {
+      "value": "EndRequest",
+      "localizedValue": "End request"
+    },
+    "category": {
+      "value": "Administrative",
+      "localizedValue": "Administrative"
+    },
+    "eventTimestamp": "2026-03-02T02:12:00.0000000Z",
+    "id": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s2/events/bc3bcf7f-fc04-57e7-9707-a9dd7b3d55ed",
+    "level": "Informational",
+    "operationId": "d28141ff-2bf7-5986-82c9-6ba2f64e0ec9",
+    "operationName": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules/write",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules/write"
+    },
+    "resourceGroupName": "rg-bakery-prod",
+    "resourceProviderName": {
+      "value": "Microsoft.Network",
+      "localizedValue": "Microsoft.Network"
+    },
+    "resourceType": {
+      "value": "Microsoft.Network/networkSecurityGroups/securityRules",
+      "localizedValue": "Microsoft.Network/networkSecurityGroups/securityRules"
+    },
+    "resourceId": "/subscriptions/cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2/resourcegroups/rg-bakery-prod/providers/Microsoft.Network/networkSecurityGroups/nsg-web/securityRules/rule-s2",
+    "status": {
+      "value": "Succeeded",
+      "localizedValue": "Succeeded"
+    },
+    "subStatus": {
+      "value": "",
+      "localizedValue": ""
+    },
+    "submissionTimestamp": "2026-03-02T02:12:00.9000000Z",
+    "subscriptionId": "cdab40d3-eac5-5b21-aa1d-6b2f9fbc16c2",
+    "httpRequest": {
+      "clientIpAddress": "203.0.113.66",
+      "method": "PUT"
+    },
+    "properties": {
+      "requestbody": "{\"properties\":{\"protocol\":\"Tcp\",\"sourcePortRange\":\"*\",\"destinationAddressPrefix\":\"*\",\"destinationPortRange\":\"*\",\"access\":\"Allow\",\"direction\":\"Inbound\",\"priority\":102,\"sourceAddressPrefix\":\"0.0.0.0/0\"}}"
+    }
+  }
+]

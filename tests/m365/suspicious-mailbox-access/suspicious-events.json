@@ -1,0 +1,130 @@
+[
+  {
+    "CreationTime": "2026-03-02T02:10:00",
+    "Id": "3bcf1296-3584-5765-8b57-bd7e87a7dd4d",
+    "Operation": "MailItemsAccessed",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 50,
+    "ResultStatus": "Succeeded",
+    "UserKey": "it.support@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "it.support@bakery.me",
+    "ClientInfoString": "Client=IMAP4",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "LogonType": 2,
+    "Folders": [
+      {
+        "Id": "SYNTHETIC-FOLDER-ID",
+        "Path": "\\Inbox",
+        "FolderItems": [
+          {
+            "Id": "SYNTHETIC-ITEM-s0",
+            "Subject": "Synthetic subject"
+          }
+        ]
+      }
+    ],
+    "OperationCount": 1,
+    "SessionId": "97d92eaa-e087-5f95-900f-c68013539a3d"
+  },
+  {
+    "CreationTime": "2026-03-02T02:11:00",
+    "Id": "cc081596-59ed-507c-a741-c257d257cac7",
+    "Operation": "MailItemsAccessed",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 50,
+    "ResultStatus": "Succeeded",
+    "UserKey": "it.support@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "it.support@bakery.me",
+    "ClientInfoString": "Client=IMAP4",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "LogonType": 2,
+    "Folders": [
+      {
+        "Id": "SYNTHETIC-FOLDER-ID",
+        "Path": "\\Inbox",
+        "FolderItems": [
+          {
+            "Id": "SYNTHETIC-ITEM-s1",
+            "Subject": "Synthetic subject"
+          }
+        ]
+      }
+    ],
+    "OperationCount": 1,
+    "SessionId": "97d92eaa-e087-5f95-900f-c68013539a3d"
+  },
+  {
+    "CreationTime": "2026-03-02T02:12:00",
+    "Id": "cc9d4e12-a556-56ac-a421-aaacffd6bd7f",
+    "Operation": "MailItemsAccessed",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 50,
+    "ResultStatus": "Succeeded",
+    "UserKey": "admin.ops@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "admin.ops@bakery.me",
+    "ClientInfoString": "Client=IMAP4",
+    "MailboxGuid": "435cac0e-5798-512a-924b-93687b599f6a",
+    "MailboxOwnerUPN": "finance.manager@bakery.me",
+    "LogonType": 2,
+    "Folders": [
+      {
+        "Id": "SYNTHETIC-FOLDER-ID",
+        "Path": "\\Inbox",
+        "FolderItems": [
+          {
+            "Id": "SYNTHETIC-ITEM-s2",
+            "Subject": "Synthetic subject"
+          }
+        ]
+      }
+    ],
+    "OperationCount": 1,
+    "SessionId": "ca962967-84bc-5192-bd4b-2801ca0f938b"
+  },
+  {
+    "CreationTime": "2026-03-02T02:13:00",
+    "Id": "9222a916-2776-5949-9f84-8a44df8f6f47",
+    "Operation": "MailItemsAccessed",
+    "OrganizationId": "dd94fe79-0663-5862-863e-c9efdba3d03e",
+    "RecordType": 50,
+    "ResultStatus": "Succeeded",
+    "UserKey": "it.support@bakery.me",
+    "UserType": 0,
+    "Version": 1,
+    "Workload": "Exchange",
+    "ClientIP": "203.0.113.66",
+    "UserId": "it.support@bakery.me",
+    "ClientInfoString": "Client=IMAP4",
+    "MailboxGuid": "bb171696-7527-544c-81d5-96a9c8a0dd49",
+    "MailboxOwnerUPN": "mary.johnson@bakery.me",
+    "LogonType": 2,
+    "Folders": [
+      {
+        "Id": "SYNTHETIC-FOLDER-ID",
+        "Path": "\\Inbox",
+        "FolderItems": [
+          {
+            "Id": "SYNTHETIC-ITEM-s3",
+            "Subject": "Synthetic subject"
+          }
+        ]
+      }
+    ],
+    "OperationCount": 1,
+    "SessionId": "97d92eaa-e087-5f95-900f-c68013539a3d"
+  }
+]

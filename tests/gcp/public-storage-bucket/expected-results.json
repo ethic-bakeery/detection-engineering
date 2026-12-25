@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "use_case": "gcp/public-storage-bucket",
+  "event_id_field": "insertId",
+  "evaluate_each_file_separately": true,
+  "logic": "Successful storage.setIamPermissions that ADDs allUsers or allAuthenticatedUsers.",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-gcs-s0",
+      "should_match": true,
+      "reason": "public member added"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-gcs-s1",
+      "should_match": true,
+      "reason": "public member added"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "syn-gcs-s2",
+      "should_match": true,
+      "reason": "public member added"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-gcs-b0",
+      "should_match": false,
+      "reason": "ADD user:mary.johnson@bakery.me"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-gcs-b1",
+      "should_match": false,
+      "reason": "ADD user:finance.manager@bakery.me"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-gcs-b2",
+      "should_match": false,
+      "reason": "REMOVE user:david.okafor@bakery.me"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-gcs-b3",
+      "should_match": false,
+      "reason": "REMOVE allUsers"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "syn-gcs-b4",
+      "should_match": false,
+      "reason": "ADD serviceAccount:billing-export@bakery-prod.iam.gserviceaccount.com"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-gcs-e0",
+      "should_match": true,
+      "reason": "public member among several deltas"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-gcs-e1",
+      "should_match": false,
+      "reason": "denied (e.g. public access prevention)"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "syn-gcs-e2",
+      "should_match": false,
+      "reason": "external domain share is exposure, but not 'public': MISSED"
+    }
+  ]
+}

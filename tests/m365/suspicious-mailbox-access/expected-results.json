@@ -1,0 +1,87 @@
+{
+  "synthetic": true,
+  "use_case": "m365/suspicious-mailbox-access",
+  "event_id_field": "Id",
+  "evaluate_each_file_separately": true,
+  "logic": "MailItemsAccessed where UserId != MailboxOwnerUPN and ClientIP outside 198.51.100.0/24 (assumed corporate range).",
+  "results": [
+    {
+      "file": "suspicious-events.json",
+      "event_id": "3bcf1296-3584-5765-8b57-bd7e87a7dd4d",
+      "should_match": true,
+      "reason": "non-owner access from outside corporate range"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "cc081596-59ed-507c-a741-c257d257cac7",
+      "should_match": true,
+      "reason": "non-owner access from outside corporate range"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "cc9d4e12-a556-56ac-a421-aaacffd6bd7f",
+      "should_match": true,
+      "reason": "non-owner access from outside corporate range"
+    },
+    {
+      "file": "suspicious-events.json",
+      "event_id": "9222a916-2776-5949-9f84-8a44df8f6f47",
+      "should_match": true,
+      "reason": "non-owner access from outside corporate range"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "cf348990-0505-54dc-ade1-83098571724c",
+      "should_match": false,
+      "reason": "owner access"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "28ef3d86-e9af-59a8-a03f-d81dccdd0b3f",
+      "should_match": false,
+      "reason": "owner access"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "7bea89aa-ac40-5924-bf72-ec694a673cdc",
+      "should_match": false,
+      "reason": "owner access"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "a724967a-e017-5998-8cdc-300ea2b9442f",
+      "should_match": false,
+      "reason": "owner access"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "4c08aaf6-e273-5200-8f7a-6abd6a736cf0",
+      "should_match": false,
+      "reason": "delegate from corporate IP"
+    },
+    {
+      "file": "benign-events.json",
+      "event_id": "65a49131-1be4-5df9-86eb-e83dd84fa9d5",
+      "should_match": false,
+      "reason": "delegate from corporate IP"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "f24fc264-b788-5dda-99f9-687b2783b0c4",
+      "should_match": false,
+      "reason": "owner from external IP: travel OR account takeover. Deliberate blind spot"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "03bbc701-0202-598e-b9e7-32c3ce961c3d",
+      "should_match": true,
+      "reason": "legitimate-looking delegate, external IP"
+    },
+    {
+      "file": "edge-case-events.json",
+      "event_id": "ce4787fc-1451-5e27-addc-0192880cf3b7",
+      "should_match": false,
+      "reason": "insider from corp network is MISSED"
+    }
+  ]
+}

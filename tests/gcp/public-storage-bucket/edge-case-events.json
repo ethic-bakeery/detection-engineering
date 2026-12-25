@@ -1,0 +1,125 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "203.0.113.66"
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "resourceName": "projects/_/buckets/bakery-me-web",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "user:sarah.williams@bakery.me"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "allUsers"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-gcs-e0",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "bakery-me-web",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:00:00Z",
+    "receiveTimestamp": "2026-03-04T10:00:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "203.0.113.66"
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "resourceName": "projects/_/buckets/bakery-me-web",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "allUsers"
+            }
+          ]
+        }
+      },
+      "status": {
+        "code": 7,
+        "message": "PERMISSION_DENIED"
+      }
+    },
+    "insertId": "syn-gcs-e1",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "bakery-me-web",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:05:00Z",
+    "receiveTimestamp": "2026-03-04T10:05:00Z",
+    "severity": "ERROR",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "authenticationInfo": {
+        "principalEmail": "cloud.admin@bakery.me"
+      },
+      "requestMetadata": {
+        "callerIp": "203.0.113.66"
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "resourceName": "projects/_/buckets/bakery-me-web",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "domain:example.com"
+            }
+          ]
+        }
+      }
+    },
+    "insertId": "syn-gcs-e2",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "bakery-me-web",
+        "project_id": "bakery-prod"
+      }
+    },
+    "timestamp": "2026-03-04T10:10:00Z",
+    "receiveTimestamp": "2026-03-04T10:10:00Z",
+    "severity": "NOTICE",
+    "logName": "projects/bakery-prod/logs/cloudaudit.googleapis.com%2Factivity"
+  }
+]
