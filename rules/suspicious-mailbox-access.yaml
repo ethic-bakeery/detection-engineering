@@ -1,0 +1,20 @@
+title: Suspicious Mailbox Access Outside Approved Subnet
+name: m365_suspicious_mailbox_access
+id: 87897288-3a4e-9724-b0a4-0d1861cac322
+author: bakeery
+status: experimental
+description: Detects MailItemsAccessed audit events where the mailbox owner UPN does not match the acting UserId and the client IP falls outside the 192.168.100.0/24 network range.
+logsource:
+  product: azure
+  service: audit
+detection:
+  selection:
+    Operation: 'MailItemsAccessed'
+  different_user:
+    MailboxOwnerUPN|neq|fieldref: UserId
+  external_connection:
+    ClientIP|cidr: "192.168.100.0/24"
+  condition: selection and different_user and not external_connection
+falsepositives:
+  - Microsoft 365 administrator accessing a mailbox for configuration or support
+level: high

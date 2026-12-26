@@ -1,0 +1,28 @@
+title: M365 External Inbox Forwarding Rule Created or Modified
+name: m365_external_inbox_forwarding_rule
+id: 87897288-3a4e-5824-b0a4-0d1861cac222
+author: bakeery
+status: experimental
+description: Detects creation or modification of an Exchange Online / M365 inbox rule that forwards or redirects email to an external address outside bakeery.me.
+logsource:
+  product: azure
+  service: audit
+detection:
+  selection_operation:
+    Operation:
+      - New-InboxRule
+      - Set-InboxRule
+  selection_forwarding:
+    Parameters.Name:
+      - ForwardTo
+      - ForwardAsAttachmentTo
+      - RedirectTo
+  selection_external:
+    Parameters.Value|contains: '@'
+  filter_internal:
+    Parameters.Value|endswith:
+      - '@bakeery.me'
+  condition: selection_operation and selection_forwarding and selection_external and not filter_internal
+falsepositives:
+  - Approved external forwarding configurations or service accounts
+level: high
