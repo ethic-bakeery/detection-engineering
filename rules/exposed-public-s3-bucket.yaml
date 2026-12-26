@@ -1,0 +1,33 @@
+title: AWS S3 Bucket Policy Potentially Exposing Bucket Publicly
+name: aws_s3_public_bucket_policy
+id: e96183cd-912c-4005-aeaa-2c940ec49f08
+status: experimental
+author: bakeery
+date: 2026-12-26
+description: Detects AWS CloudTrail PutBucketPolicy calls that apply an Allow statement with a wildcard principal and no Condition block, potentially exposing an S3 bucket publicly.
+references:
+  - https://attack.mitre.org/techniques/T1530/
+logsource:
+  product: aws
+  service: cloudtrail
+detection:
+  selection:
+    eventName: PutBucketPolicy
+    requestParameters.bucketPolicy.Statement.Effect: Allow
+  everyone_principal:
+    requestParameters.bucketPolicy.Statement.Principal: '*'
+  everyone_aws_principal:
+    requestParameters.bucketPolicy.Statement.Principal.AWS: '*'
+  restricted:
+    requestParameters.bucketPolicy.Statement.Condition|exists: true
+  denied:
+    errorCode|exists: true
+  condition: selection and (everyone_principal or everyone_aws_principal) and not restricted and not denied
+falsepositives:
+  - Intentionally public static website or asset buckets with S3 Block Public Access explicitly disabled
+  - Automated infrastructure or Terraform runs that temporarily attach wildcard statements before applying conditions
+level: high
+tags:
+  - attack.collection
+  - attack.exfiltration
+  - attack.t1530

@@ -1,0 +1,43 @@
+title: AWS IAM Privilege Escalation via Policy Attachment or Inline Policy
+name: aws_iam_privilege_modification
+id: 67897228-2a4e-5824-b0a8-0d1861cac333
+status: experimental
+author: bakeery
+date: 2026-12-26
+description: Detects successful AWS CloudTrail events that attach high-privilege managed policies (AdministratorAccess, IAMFullAccess) or write wildcard inline IAM policies to users, roles, or groups outside the TerraformDeploy pipeline.
+references:
+  - https://attack.mitre.org/techniques/T1098/003/
+logsource:
+  product: aws
+  service: cloudtrail
+detection:
+  attach:
+    eventName:
+      - AttachUserPolicy
+      - AttachRolePolicy
+      - AttachGroupPolicy
+    requestParameters.policyArn|endswith:
+      - /AdministratorAccess
+      - /IAMFullAccess
+  inline:
+    eventName:
+      - PutUserPolicy
+      - PutRolePolicy
+      - PutGroupPolicy
+    requestParameters.policyDocument|contains|all:
+      - '"Effect":"Allow"'
+      - '"Action":"*"'
+      - '"Resource":"*"'
+  denied:
+    errorCode|exists: true
+  pipeline:
+    userIdentity.arn|contains: ':assumed-role/TerraformDeploy/'
+  condition: (attach or inline) and not denied and not pipeline
+falsepositives:
+  - Authorized break-glass administrative changes performed outside Terraform
+  - New AWS account bootstrapping or IAM role provisioning scripts
+level: high
+tags:
+  - attack.privilege_escalation
+  - attack.persistence
+  - attack.t1098.003
