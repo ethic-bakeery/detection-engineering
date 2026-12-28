@@ -1,38 +1,38 @@
-title: AWS Console Sign-In Failure Without the MFA
+title: AWS Console Sign-In Failure Without MFA
 id: 87897228-3a4e-5824-b0a4-0d1861cac333
 name: aws_console_failed_signin_no_mfa
 author: bakeery
 status: experimental
-description: Detects failed AWS Management Console sign-in attempts where MFA was not explicitly reported as used. Serves as the base event rule for brute-force and password-spray correlation.
+description: Detects failed AWS Management Console sign-in attempts where MFA was not reported as used. Serves as the base event rule for brute-force and password-spray correlation.
 logsource:
   product: aws
   service: cloudtrail
 detection:
   selection:
+    eventName: ConsoleLogin
     responseElements.ConsoleLogin: "Failure"
   filter_mfa_used:
     additionalEventData.MFAUsed: "Yes"
   condition: selection and not filter_mfa_used
 falsepositives:
-  - Legitimate user retrying sign-in from a known corporate or NAT subnet (such as 192.168.100.0/24)
+  - Legitimate user retrying sign-in from a known corporate or NAT subnet
 level: medium
----
+--- 
 title: AWS Console Brute Force Correlation
 id: 87617228-3a4e-5824-b0a4-0d1861cac321
 name: aws_console_brute_force_correlation
 author: bakeery
 status: experimental
-description: Detects repeated failed AWS Console sign-ins against the same username from the same source IP (5 or more in 10 minutes).
+description: Detects 5 or more failed AWS Console sign-in events against the same username from the same source IP within 10 minutes.
 correlation:
-  type: value_count
+  type: event_count
   rules:
-    - aws_console_failed_signin_no_mfa
+    - 87897228-3a4e-5824-b0a4-0d1861cac333
   timespan: 10m
   group-by:
     - sourceIPAddress
-    - userName
+    - userIdentity.userName
   condition:
-    field: userName
     gte: 5
 falsepositives:
   - Shared NAT gateways, VPN exit nodes, or automated scripts using stale credentials
@@ -43,16 +43,16 @@ id: 5c4d3e2f-1a0b-4c9d-8e7f-6a5b4c3d2e1f
 name: aws_console_password_spray_correlation
 author: bakeery
 status: experimental
-description: Detects horizontal password spraying against AWS Console when 5 or more distinct usernames fail from the same source IP within 10 minutes.
+description: Detects 5 or more distinct usernames targeted by failed AWS Console sign-ins from the same source IP within 10 minutes.
 correlation:
   type: value_count
   rules:
-    - aws_console_failed_signin_no_mfa
+    - 87897228-3a4e-5824-b0a4-0d1861cac333
   timespan: 10m
   group-by:
     - sourceIPAddress
   condition:
-    field: userName
+    field: userIdentity.userName
     gte: 5
 falsepositives:
   - Corporate NAT gateways, VPN concentrators, or shared proxies
