@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 
 import os
@@ -145,4 +144,3 @@ if failure_count:
 
 if success_count == 0:
     sys.exit("[ERROR] No rules were deployed.")
-```
