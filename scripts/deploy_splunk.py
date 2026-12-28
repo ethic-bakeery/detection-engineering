@@ -19,6 +19,8 @@ for arg in sys.argv[1:]:
         continue
 
     search_name = f"DaC - {spl_path.stem}"
+    search_url = f"{endpoint}/{quote(search_name, safe='')}"
+
     payload = {
         "name": search_name,
         "search": spl_text,
@@ -29,9 +31,50 @@ for arg in sys.argv[1:]:
         "alert.track": "1",
     }
 
-    resp = requests.post(endpoint, headers=headers, data=payload, verify=verify, timeout=30)
-    if resp.status_code == 409:
-        update_url = f"{endpoint}/{quote(search_name, safe='')}"
-        resp = requests.post(update_url, headers=headers, data=payload, verify=verify, timeout=30)
-    resp.raise_for_status()
-    print(f"[DEPLOYED] {search_name}")
+    # Check whether the saved search already exists
+    check = requests.get(
+        search_url,
+        headers=headers,
+        params={"output_mode": "json"},
+        verify=verify,
+        timeout=30,
+    )
+
+    if check.status_code == 200:
+        # Update existing saved search
+        payload.pop("name")
+        resp = requests.post(
+            search_url,
+            headers=headers,
+            data=payload,
+            params={"output_mode": "json"},
+            verify=verify,
+            timeout=30,
+        )
+        action = "UPDATED"
+
+    elif check.status_code == 404:
+        # Create new saved search
+        resp = requests.post(
+            endpoint,
+            headers=headers,
+            data=payload,
+            params={"output_mode": "json"},
+            verify=verify,
+            timeout=30,
+        )
+        action = "CREATED"
+
+    else:
+        raise RuntimeError(
+            f"Could not check saved search '{search_name}': "
+            f"HTTP {check.status_code}: {check.text}"
+        )
+
+    if not resp.ok:
+        raise RuntimeError(
+            f"Failed to {action.lower()} '{search_name}': "
+            f"HTTP {resp.status_code}: {resp.text}"
+        )
+
+    print(f"[{action}] {search_name}")
