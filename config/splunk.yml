@@ -1,4 +1,14 @@
-﻿backend: splunk
+# Splunk Sigma conversion & deployment metadata
+target: splunk
 output_format: default
-# Sigma CLI backend configuration.
-# Adjust according to your installed pySigma Splunk backend.
+
+# verify exact pipeline names installed in your runner venv with: sigma list pipelines splunk
+pipelines:
+  - splunk_cim
+
+defaults:
+  earliest_time: "-15m"
+  latest_time: "now"
+  cron_schedule: "*/10 * * * *"
+  dispatch_earliest_time: "-15m"
+  dispatch_latest_time: "now"
