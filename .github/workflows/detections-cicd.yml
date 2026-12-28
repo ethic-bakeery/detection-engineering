@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Sigma CLI and Splunk backend
+      - name: Install Sigma CLI and the Splunk backend
         run: |
           python3 -m pip install --upgrade pip
           pip install sigma-cli pysigma-backend-splunk requests pyyaml
