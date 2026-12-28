@@ -4,7 +4,7 @@ id: 67897228-2a4e-5824-b0a8-0d1861cac333
 status: experimental
 author: bakeery
 date: 2026-12-26
-description: Detects successful AWS CloudTrail events that attach high-privilege managed policies (AdministratorAccess, IAMFullAccess) or write wildcard inline IAM policies to users, roles, or groups outside the TerraformDeploy pipeline.
+description: Detects successful AWS CloudTrail events that attach high-privilege managed policies or write wildcard inline IAM policies to users, roles, or groups outside the TerraformDeploy pipeline.
 references:
   - https://attack.mitre.org/techniques/T1098/003/
 logsource:
