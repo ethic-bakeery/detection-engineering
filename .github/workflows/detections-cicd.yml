@@ -33,7 +33,7 @@ jobs:
           pip show pysigma-backend-splunk
           sigma list pipelines splunk
 
-      - name: Validate Sigma rules with Python script
+      - name: Validate Sigma rules with a Python script
         run: python3 scripts/validate_rules.py
 
       - name: Lint Sigma rules
