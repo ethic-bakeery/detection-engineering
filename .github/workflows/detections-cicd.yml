@@ -1,22 +1,16 @@
-﻿name: Detection Rule Validation
+name: Detection-as-Code CI/CD
 
 on:
   pull_request:
-    paths:
-      - "rules/**"
-      - "tests/**"
-      - "config/**"
+    branches: ["main"]
+    paths: ["rules/**", "tests/**", "config/**", "scripts/**"]
   push:
     branches: ["main"]
-    paths:
-      - "rules/**"
-      - "tests/**"
-      - "config/**"
+    paths: ["rules/**", "tests/**", "config/**", "scripts/**"]
 
 jobs:
-  validate:
-    runs-on: ubuntu-latest
-
+  ci-validate-and-compile:
+    runs-on: [self-hosted, Linux]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,8 +20,54 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - name: Install Sigma CLI and Splunk backend
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install sigma-cli pysigma-backend-splunk requests pyyaml
 
-      - name: Validate Sigma rules
-        run: python scripts/validate_rules.py
+      - name: Validate Sigma rules with Python script
+        run: python3 scripts/validate_rules.py
+
+      - name: Lint Sigma rules
+        run: sigma check rules/
+
+      - name: Compile to Splunk
+        run: |
+          mkdir -p build/splunk
+          for f in rules/*.yaml rules/*.yml; do
+            [ -e "$f" ] || continue
+            base=$(basename "${f%.*}")
+            sigma convert -t splunk "$f" > "build/splunk/${base}.spl"
+          done
+          ls -la build/splunk
+          test -n "$(ls -A build/splunk)"
+          test -s build/splunk/*
+
+      - name: Upload compiled artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: compiled-rules
+          path: build/
+
+  cd-deploy-splunk:
+    needs: ci-validate-and-compile
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: [self-hosted, Linux]
+    environment: splunk-prod
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download compiled artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: compiled-rules
+          path: build/
+
+      - name: Deploy to Splunk
+        env:
+          SPLUNK_URL: ${{ secrets.SPLUNK_HEC_OR_API_URL }}
+          SPLUNK_TOKEN: ${{ secrets.SPLUNK_API_TOKEN }}
+          SPLUNK_VERIFY_TLS: ${{ vars.SPLUNK_VERIFY_TLS }}
+        run: |
+          python3 scripts/deploy_splunk.py build/splunk/*.spl
