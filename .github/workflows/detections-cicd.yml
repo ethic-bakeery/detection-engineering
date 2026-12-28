@@ -8,7 +8,11 @@ on:
   push:
     branches: ["main"]
     paths: ["rules/**", "tests/**", "config/**", "scripts/**", ".github/workflows/**"]
-
+    
+concurrency:
+  group: splunk-detection-deployment
+  cancel-in-progress: false
+  
 jobs:
   ci-validate-and-compile:
     runs-on: [self-hosted, Linux]
