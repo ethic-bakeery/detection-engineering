@@ -13,18 +13,16 @@ logsource:
 detection:
   selection:
     eventName: PutBucketPolicy
-    requestParameters.bucketPolicy.Statement{}.Effect: Allow
+    requestParameters.bucketPolicy.Statement.Effect: Allow
   everyone_principal:
-    requestParameters.bucketPolicy.Statement{}.Principal: '\*'
+    requestParameters.bucketPolicy.Statement.Principal: '\*'
   everyone_aws_principal:
-    requestParameters.bucketPolicy.Statement{}.Principal.AWS: '\*'
-  restricted:
-    requestParameters.bucketPolicy.Statement{}.Condition.IpAddress.aws:SourceIp|exists: true
+    requestParameters.bucketPolicy.Statement.Principal.AWS: '\*'
   denied:
     errorCode|exists: true
-  condition: selection and (everyone_principal or everyone_aws_principal) and not restricted and not denied
+  condition: selection and (everyone_principal or everyone_aws_principal) and not denied
 falsepositives:
-  - Intentionally public static website or asset buckets with S3 Block Public Access explicitly disabled
+  - Intentionally public static website or asset buckets
   - Approved public bucket policies
 level: high
 tags:
