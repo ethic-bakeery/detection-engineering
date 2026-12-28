@@ -4,7 +4,7 @@ id: e96183cd-912c-4005-aeaa-2c940ec49f08
 status: experimental
 author: bakeery
 date: 2026-12-26
-description: Detects AWS CloudTrail PutBucketPolicy calls that apply an Allow statement with a wildcard principal and no Condition block, potentially exposing an S3 bucket publicly.
+description: Detects AWS CloudTrail PutBucketPolicy calls that apply an Allow statement with a wildcard principal and no observed source-IP condition.
 references:
   - https://attack.mitre.org/techniques/T1530/
 logsource:
@@ -13,19 +13,19 @@ logsource:
 detection:
   selection:
     eventName: PutBucketPolicy
-    requestParameters.bucketPolicy.Statement.Effect: Allow
+    requestParameters.bucketPolicy.Statement{}.Effect: Allow
   everyone_principal:
-    requestParameters.bucketPolicy.Statement.Principal: '*'
+    requestParameters.bucketPolicy.Statement{}.Principal: '\*'
   everyone_aws_principal:
-    requestParameters.bucketPolicy.Statement.Principal.AWS: '*'
+    requestParameters.bucketPolicy.Statement{}.Principal.AWS: '\*'
   restricted:
-    requestParameters.bucketPolicy.Statement.Condition|exists: true
+    requestParameters.bucketPolicy.Statement{}.Condition.IpAddress.aws:SourceIp|exists: true
   denied:
     errorCode|exists: true
   condition: selection and (everyone_principal or everyone_aws_principal) and not restricted and not denied
 falsepositives:
   - Intentionally public static website or asset buckets with S3 Block Public Access explicitly disabled
-  - Automated infrastructure or Terraform runs that temporarily attach wildcard statements before applying conditions
+  - Approved public bucket policies
 level: high
 tags:
   - attack.collection
