@@ -3,14 +3,16 @@ name: Detection-as-Code CI/CD
 on:
   pull_request:
     branches: ["main"]
-    paths: ["rules/**", "tests/**", "config/**", "scripts/**"]
+    paths: ["rules/**", "tests/**", "config/**", "scripts/**", ".github/workflows/**"]
+
   push:
     branches: ["main"]
-    paths: ["rules/**", "tests/**", "config/**", "scripts/**"]
+    paths: ["rules/**", "tests/**", "config/**", "scripts/**", ".github/workflows/**"]
 
 jobs:
   ci-validate-and-compile:
     runs-on: [self-hosted, Linux]
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,38 +27,82 @@ jobs:
           python3 -m pip install --upgrade pip
           pip install sigma-cli pysigma-backend-splunk requests pyyaml
 
+      - name: Verify Sigma installation
+        run: |
+          sigma --version
+          sigma list pipelines splunk
+
       - name: Validate Sigma rules with Python script
         run: python3 scripts/validate_rules.py
 
       - name: Lint Sigma rules
         run: sigma check rules/
 
-      - name: Compile to Splunk
+      - name: Compile Sigma rules to Splunk SPL
         run: |
+          set -euo pipefail
+
           mkdir -p build/splunk
-          for f in rules/*.yaml rules/*.yml; do
-            [ -e "$f" ] || continue
+
+          count=0
+
+          while IFS= read -r -d '' f; do
             base=$(basename "${f%.*}")
-            sigma convert -t splunk "$f" > "build/splunk/${base}.spl"
-          done
-          ls -la build/splunk
-          test -n "$(ls -A build/splunk)"
-          test -s build/splunk/*
+
+            echo "Compiling: $f"
+
+            sigma convert \
+              -t splunk \
+              --without-pipeline \
+              "$f" > "build/splunk/${base}.spl"
+
+            test -s "build/splunk/${base}.spl"
+
+            echo "[COMPILED] ${base}.spl"
+
+            count=$((count + 1))
+
+          done < <(find rules -type f \( -name "*.yaml" -o -name "*.yml" \) -print0 | sort -z)
+
+          if [ "$count" -eq 0 ]; then
+            echo "ERROR: No Sigma rules found."
+            exit 1
+          fi
+
+          echo "Successfully compiled $count Sigma rules."
+
+          ls -lh build/splunk/
 
       - name: Upload compiled artifacts
         uses: actions/upload-artifact@v4
         with:
           name: compiled-rules
           path: build/
+          if-no-files-found: error
+          retention-days: 14
 
   cd-deploy-splunk:
     needs: ci-validate-and-compile
+
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+
     runs-on: [self-hosted, Linux]
+
     environment: splunk-prod
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deployment dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install requests
 
       - name: Download compiled artifacts
         uses: actions/download-artifact@v4
@@ -64,9 +110,21 @@ jobs:
           name: compiled-rules
           path: build/
 
+      - name: Verify compiled artifacts
+        run: |
+          set -euo pipefail
+
+          if ! ls build/splunk/*.spl >/dev/null 2>&1; then
+            echo "ERROR: No compiled SPL files found."
+            exit 1
+          fi
+
+          echo "Compiled SPL files:"
+          ls -lh build/splunk/
+
       - name: Deploy to Splunk
         env:
-          SPLUNK_URL: ${{ secrets.SPLUNK_HEC_OR_API_URL }}
+          SPLUNK_URL: ${{ secrets.SPLUNK_MGMT_URL }}
           SPLUNK_TOKEN: ${{ secrets.SPLUNK_API_TOKEN }}
           SPLUNK_VERIFY_TLS: ${{ vars.SPLUNK_VERIFY_TLS }}
         run: |
