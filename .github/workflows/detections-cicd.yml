@@ -29,7 +29,8 @@ jobs:
 
       - name: Verify Sigma installation
         run: |
-          sigma --version
+          pip show sigma-cli
+          pip show pysigma-backend-splunk
           sigma list pipelines splunk
 
       - name: Validate Sigma rules with Python script
