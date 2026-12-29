@@ -15,7 +15,7 @@ detection:
     additionalEventData.MFAUsed: "Yes"
   condition: selection and not filter_mfa_used
 falsepositives:
-  - Legitimate user retrying sign-in from a known corporate or NAT subnet
+  - Legitimate user retrying sign in from a known corporate or NAT subnet
 level: medium
 --- 
 title: AWS Console Brute Force Correlation
