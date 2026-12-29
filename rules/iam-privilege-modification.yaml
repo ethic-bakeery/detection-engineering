@@ -34,7 +34,7 @@ detection:
     userIdentity.arn|contains: ':assumed-role/TerraformDeploy/'
   condition: (attach or inline) and not denied and not pipeline
 falsepositives:
-  - Authorized break-glass administrative changes performed outside Terraform
+  - Authorized break-glass administrative changes performed outside a Terraform
   - New AWS account bootstrapping or IAM role provisioning scripts
 level: high
 tags:
