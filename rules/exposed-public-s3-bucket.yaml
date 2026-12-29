@@ -22,7 +22,7 @@ detection:
     errorCode|exists: true
   condition: selection and (everyone_principal or everyone_aws_principal) and not denied
 falsepositives:
-  - Intentionally public static website or asset buckets
+  - Intentionally public static website or asset bucket
   - Approved public bucket policies
 level: high
 tags:
